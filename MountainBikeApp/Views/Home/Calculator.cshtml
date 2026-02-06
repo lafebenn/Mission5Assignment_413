@@ -1,0 +1,49 @@
+@{
+    ViewData["Title"] = "Lessons Calculator";
+}
+
+<div class="text-center">
+    
+    <h2 class="display-4">Mountain Bike Lesson Calculator</h2>
+    
+    <p class="lead">
+        Ready to shred? I offer one-on-one coaching to help you master the trails.
+        Enter the number of hours below to see the total cost.
+    </p>
+
+    <div class="card p-5 shadow mx-auto mt-4" style="max-width: 600px;">
+        
+        <div class="row g-3 align-items-center justify-content-center">
+            
+            <div class="col-md-8">
+                <label for="txtHours" class="form-label h5">Hours Needed:</label>
+                <input type="number" id="txtHours" class="form-control form-control-lg text-center" placeholder="Input hours here....." min="0" />
+            </div>
+
+            <div class="col-md-8 mt-3">
+                <label class="form-label h5">Hourly Rate:</label>
+                <div class="input-group input-group-lg">
+                    <span class="input-group-text">$</span>
+                    <input type="text" id="txtRate" class="form-control text-center bg-white" value="35.00" readonly />
+                </div>
+            </div>
+
+            <div class="col-md-8 mt-4">
+                <button id="btnCalculate" class="btn btn-primary btn-lg w-100">Calculate Total</button>
+            </div>
+
+        </div>
+
+        <div class="mt-4 p-3 bg-light rounded border">
+            <h4>Total Cost: <span id="outputTotal" class="text-success fw-bold">$0.00</span></h4>
+        </div>
+    
+    </div>
+
+    <div class="mt-4 mb-5">
+        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Back to Home</a>
+    </div>
+
+</div>
+
+<script src="~/js/calculator.js"></script>
